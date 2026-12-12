@@ -1,0 +1,14 @@
+** TF-IDF
+  => statistical weighting technique taht measures how important a term is to a particular doc relative to and entire copus
+
+
+TF-IDF(t, d) = TF(t, d) x IDF(t)
+
+
+TF - local importance freq in a doc /\ IDF - Global importance Rarity across corpus
+                                    ||
+                                  TF-IDF
+                            statistical term importance
+
+
+
