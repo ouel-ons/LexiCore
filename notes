@@ -12,3 +12,8 @@ TF - local importance freq in a doc /\ IDF - Global importance Rarity across cor
 
 
 
+ TF-IDF(t, d) = f(t, d) x ln(N / df(t))
+
+
+
+ 
